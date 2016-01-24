@@ -22,3 +22,4 @@
 ### MySQL
 
 * les requêtes doivent être sécurisé
+* hachage des code MD5
