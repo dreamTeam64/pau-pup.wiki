@@ -11,7 +11,8 @@
 
 ## Contenu de l'espace
 
-* Voir les résultats de la page Contact
+* Voir les résultats de la page Contact sous forme d'un tableau
+* Un bouton de notification
 * Personnalisation du profil de l'utilisateur (changement de Nom, mot de passe, image de profil)
 
 ## test
