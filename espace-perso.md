@@ -8,7 +8,7 @@
 * les mdp ne doivent pas pouvoir être intercepté clairement par une attaque du milieu
 * les sessions doivent ne doivent pas être active plus de 15 min après la déconnexion du client
 * le page doit avertir le client par une bannière pop up discrète et visible que le serveur stock des cookies sur son pc
-* le formulaire doit être géré en java
+* le formulaire doit être géré en javascript
 
 ## Contenu de l'espace
 
