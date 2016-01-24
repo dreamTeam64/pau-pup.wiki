@@ -2,10 +2,17 @@
 
 ## contraintes
 
+* Page d'inscription (avec un code qu'on se partage pour pas qu'il y est des gens qui s'inscrivent autre que nous ^^)
 * l'accès doit se faire par une page de connexion login/mdp
+* Sauvegarde de l'username via une case "remember me".
 * les mdp ne doivent pas pouvoir être intercepté clairement par une attaque du milieu
 * les sessions doivent ne doivent pas être active plus de 15 min après la déconnexion du client
 * le page doit avertir le client par une bannière pop up discrète et visible que le serveur stock des cookies sur son pc
+
+## Contenu de l'espace
+
+* Voir les résultats de la page Contact
+* Personnalisation du profil de l'utilisateur (changement de Nom, mot de passe, image de profil)
 
 ## test
 ### navigateurs
