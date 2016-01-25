@@ -21,8 +21,9 @@
 
 * La page doit fonctionner sur (Chrome,Edge,Firefox,Opera)
 
-![databases](paupup.ddns.net/Images/bdd1.png)
 ### MySQL
 
 * les requêtes doivent être sécurisé
 * hachage des code MD5
+
+![databases](http://paupup.ddns.net/Images/bdd1.png)
