@@ -27,3 +27,4 @@
 * hachage des code MD5
 
 ![databases](http://paupup.ddns.net/Images/bdd1.png)
+![databases](http://paupup.ddns.net/Images/bdd2.png)
